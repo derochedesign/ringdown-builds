@@ -11,7 +11,7 @@ Finished builds of Ringdown, a snowy horror mod for Minecraft 26.1.2 on NeoForge
 
 If the server says your version doesn't match, close the game and start it again.
 
-[Sodium](https://modrinth.com/mod/sodium) and [Iris](https://modrinth.com/mod/iris) are downloaded from Modrinth along with it.
+[Sodium](https://modrinth.com/mod/sodium), [Iris](https://modrinth.com/mod/iris) and three shader packs (Complementary Reimagined, BSL and MakeUp Ultra Fast) are downloaded from Modrinth along with it. Shaders are off until you pick one, under Options, Video Settings, Shader Packs.
 
 ## Licence
 

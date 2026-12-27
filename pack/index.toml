@@ -13,3 +13,18 @@ hash = "31215ccdea234f8bc77237ee99a35bc18c2b709ad3e415a487643012240b8c59"
 file = "mods/sodium.pw.toml"
 hash = "28ac0a3f463db9b3e3809080dada7e757cbbbb99c75ac99be509ad4d5c4268fa"
 metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "15f1c95c6a4a73544631ac721fee5196a37ce7dce5e9c8830270139a802eb605"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
+metafile = true

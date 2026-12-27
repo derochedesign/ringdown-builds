@@ -1,0 +1,13 @@
+name = "Ringdown"
+author = "derochedesign"
+version = "0.20.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3cba1dc68e888af2c851d9808f093ca0ebcb003923144a92624f43fc954711a7"
+
+[versions]
+minecraft = "26.1.2"
+neoforge = "26.1.2.130"

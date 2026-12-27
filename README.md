@@ -5,7 +5,7 @@ Finished builds of Ringdown, a snowy horror mod for Minecraft 26.1.2 on NeoForge
 ## Playing
 
 1. Install [Prism Launcher](https://prismlauncher.org) and sign in with your Minecraft account.
-2. Download [Ringdown.zip](https://github.com/derochedesign/ringdown-builds/raw/main/prism/Ringdown.zip).
+2. Download [Ringdown.zip](https://raw.githubusercontent.com/derochedesign/ringdown-builds/main/prism/Ringdown.zip).
 3. In Prism, choose **Add Instance**, then **Import**, and pick the zip.
 4. Press play. The newest build is downloaded every time you start the game.
 
